@@ -6,32 +6,41 @@
 <title>GIFTORA - Handmade Calligraphy Gifts | Mangalore</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:'Georgia',serif}
-body{background:#FFF8F0;color:#3A2A2A}
-header{background:#fff;padding:15px 20px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;box-shadow:0 2px 10px rgba(0,0,0,.08);z-index:10}
-.logo{font-size:26px;font-weight:bold;letter-spacing:3px}.logo span{color:#C9A86A}
-nav a{margin:0 10px;text-decoration:none;color:#3A2A2A;font-size:14px}
-.btn{background:#C9A86A;color:#fff;padding:10px 18px;border-radius:25px;text-decoration:none;font-weight:bold;border:none;cursor:pointer}
-.hero{background:linear-gradient(135deg,#FCE4EC,#FFF8E1);padding:40px 20px;text-align:center}
-.hero h1{font-size:38px;line-height:1.2}.hero h1 i{color:#C9A86A}
-.hero p{margin:15px 0;color:#777}
-.products{padding:30px 20px;max-width:1100px;margin:auto}
-.products h2{text-align:center;margin-bottom:20px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
-.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 5px 20px rgba(0,0,0,.07);text-align:center;padding-bottom:15px}
-.card img{width:100%;height:180px;object-fit:cover}
-.card h3{margin:12px 0 5px}.card p{color:#888;font-size:13px}
-.price{font-weight:bold;color:#C9A86A;font-size:18px;margin:5px 0}
-.card button{background:#3A2A2A;color:#fff;border:none;padding:9px 16px;border-radius:20px;cursor:pointer;margin:3px}
-.order,.contact{max-width:700px;margin:20px auto;background:#fff;padding:25px;border-radius:18px;box-shadow:0 5px 20px rgba(0,0,0,.07)}
-.order h2,.contact h2{text-align:center;margin-bottom:15px}
-input,select,textarea{width:100%;padding:12px;margin:8px 0;border:1px solid #eee;border-radius:12px}
-.contact p{margin:8px 0;text-align:center}
-footer{text-align:center;padding:20px;color:#999;font-size:13px}
-/* AI CHAT */
-#chatBtn{position:fixed;bottom:20px;right:20px;background:#C9A86A;color:#fff;border:none;width:60px;height:60px;border-radius:50%;font-size:26px;cursor:pointer;box-shadow:0 5px 20px rgba(0,0,0,.3);z-index:99}
-#chatBox{display:none;position:fixed;bottom:90px;right:20px;width:320px;max-width:90vw;background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.2);overflow:hidden;z-index:99}
+body{background:#FFF8F0;color:#3A2A2A;overflow-x:hidden}
+header{background:#fff;padding:12px 14px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;box-shadow:0 2px 10px rgba(0,0,0,.08);z-index:10;flex-wrap:wrap;gap:8px}
+.logo{font-size:22px;font-weight:bold;letter-spacing:2px;white-space:nowrap}.logo span{color:#C9A86A}
+nav{display:flex;gap:12px;flex-wrap:wrap}
+nav a{text-decoration:none;color:#3A2A2A;font-size:14px}
+.btn{background:#C9A86A;color:#fff;padding:11px 18px;border-radius:25px;text-decoration:none;font-weight:bold;border:none;cursor:pointer;display:inline-block;text-align:center}
+.btn-dark{background:#3A2A2A}
+.hero{background:linear-gradient(135deg,#FCE4EC,#FFF8E1);padding:32px 16px;text-align:center}
+.hero h1{font-size:34px;line-height:1.15}.hero h1 i{color:#C9A86A}
+.hero p{margin:14px 0;color:#777;font-size:14px}
+.hero-btns{display:flex;flex-direction:column;gap:10px;max-width:320px;margin:0 auto}
+.hero-btns .btn{width:100%}
+.products{padding:26px 14px;max-width:1100px;margin:auto}
+.products h2{text-align:center;margin-bottom:18px;font-size:22px}
+.grid{display:grid;grid-template-columns:1fr;gap:16px}
+@media(min-width:600px){.grid{grid-template-columns:repeat(2,1fr)}.hero-btns{flex-direction:row;max-width:520px}.hero h1{font-size:42px}}
+@media(min-width:900px){.grid{grid-template-columns:repeat(3,1fr)}}
+.card{background:#fff;border-radius:18px;overflow:hidden;box-shadow:0 5px 20px rgba(0,0,0,.07);text-align:center;padding-bottom:16px}
+.card img{width:100%;height:200px;object-fit:cover;display:block}
+.card h3{margin:12px 10px 5px;font-size:18px}.card p{color:#888;font-size:13px;padding:0 10px}
+.price{font-weight:bold;color:#C9A86A;font-size:19px;margin:8px 0}
+.card-btns{display:flex;gap:8px;justify-content:center;padding:0 10px}
+.card button{background:#3A2A2A;color:#fff;border:none;padding:10px 14px;border-radius:20px;cursor:pointer;flex:1}
+.card button.gold{background:#C9A86A}
+.cart-box{text-align:center;margin-top:18px;background:#fff;padding:14px;border-radius:14px}
+.order,.contact{max-width:700px;margin:20px 14px;background:#fff;padding:22px 16px;border-radius:18px;box-shadow:0 5px 20px rgba(0,0,0,.07)}
+@media(min-width:700px){.order,.contact{margin:20px auto}}
+.order h2,.contact h2{text-align:center;margin-bottom:12px;font-size:22px}
+input,select,textarea{width:100%;padding:13px;margin:8px 0;border:1px solid #eee;border-radius:12px;font-size:15px}
+.contact p{margin:10px 0;text-align:center;font-size:15px;word-break:break-word}
+footer{text-align:center;padding:20px;color:#999;font-size:13px;padding-bottom:90px}
+#chatBtn{position:fixed;bottom:18px;right:16px;background:#C9A86A;color:#fff;border:none;width:58px;height:58px;border-radius:50%;font-size:24px;cursor:pointer;box-shadow:0 5px 20px rgba(0,0,0,.3);z-index:99}
+#chatBox{display:none;position:fixed;bottom:85px;right:12px;left:12px;max-width:360px;margin-left:auto;background:#fff;border-radius:18px;box-shadow:0 10px 30px rgba(0,0,0,.2);overflow:hidden;z-index:99}
 #chatHead{background:#3A2A2A;color:#fff;padding:14px;font-weight:bold}
-#chatMsgs{height:260px;overflow:auto;padding:12px;font-size:14px}
+#chatMsgs{height:240px;overflow:auto;padding:12px;font-size:14px}
 .msg{margin:8px 0;padding:10px 12px;border-radius:14px;max-width:85%}
 .ai{background:#FFF3E0}.user{background:#C9A86A;color:#fff;margin-left:auto}
 #chatInput{display:flex;padding:10px;gap:5px}
@@ -39,26 +48,24 @@ footer{text-align:center;padding:20px;color:#999;font-size:13px}
 </style>
 </head>
 <body>
-
 <header>
 <div class="logo">GIFTORA<span>✦</span></div>
 <nav><a href="#shop">Shop</a><a href="#order">Order</a><a href="#contact">Contact</a></nav>
 <a class="btn" href="#order">Order Now</a>
 </header>
-
 <section class="hero">
 <h1>Handmade Gifts,<br><i>Written With Love.</i></h1>
 <p>Calligraphy • Custom Hampers • Bouquets • Mangalore • Shipping All Over India</p>
+<div class="hero-btns">
 <a class="btn" href="#shop">Shop Handmade Gifts</a>
-<a class="btn" style="background:#3A2A2A" href="https://wa.me/919876543210">Order on WhatsApp</a>
+<a class="btn btn-dark" href="https://wa.me/919876543210">Order on WhatsApp</a>
+</div>
 </section>
-
 <section class="products" id="shop">
 <h2>✦ Shop Handmade Gifts ✦</h2>
 <div class="grid" id="productGrid"></div>
-<p style="text-align:center;margin-top:15px">Cart: <b id="cartCount">0</b> items | Total: ₹<b id="cartTotal">0</b> <button class="btn" onclick="goOrder()">Checkout →</button></p>
+<div class="cart-box">Cart: <b id="cartCount">0</b> items | Total: ₹<b id="cartTotal">0</b><br><br><button class="btn" onclick="goOrder()">Checkout →</button></div>
 </section>
-
 <section class="order" id="order">
 <h2>Place Your Order 🛒</h2>
 <p style="text-align:center;color:#888">Fill this form - We will confirm on WhatsApp!</p>
@@ -76,7 +83,6 @@ footer{text-align:center;padding:20px;color:#999;font-size:13px}
 <button class="btn" style="width:100%" onclick="placeOrder()">Submit Order → WhatsApp</button>
 <p id="orderMsg" style="text-align:center;color:green;margin-top:10px"></p>
 </section>
-
 <section class="contact" id="contact">
 <h2>Contact Us 💌</h2>
 <p>📍 Mangalore, Karnataka, India</p>
@@ -85,16 +91,13 @@ footer{text-align:center;padding:20px;color:#999;font-size:13px}
 <p>✉️ Email: hello@giftora.com</p>
 <p>🚚 Shipping All Over India • Custom Orders Available</p>
 </section>
-
-<footer>Made with Love in Mangalore • © 2026 GIFTORA • Website by Remruatpuia</footer>
-
+<footer>Made with Love in Mangalore • © 2026 GIFTORA</footer>
 <button id="chatBtn" onclick="toggleChat()">💬</button>
 <div id="chatBox">
 <div id="chatHead">GIFTORA AI Assistant ✨<span style="float:right;cursor:pointer" onclick="toggleChat()">×</span></div>
 <div id="chatMsgs"><div class="msg ai">Hi! I can help you order a gift! 🎁<br>What do you want? Hamper? Bouquet? Calligraphy?</div></div>
 <div id="chatInput"><input id="chatText" placeholder="Type here..."><button class="btn" onclick="sendChat()">Send</button></div>
 </div>
-
 <script>
 const products=[
 {name:"Custom Calligraphy Gift",desc:"Handwritten name / quote",price:499,img:"https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=600"},
@@ -104,38 +107,15 @@ const products=[
 {name:"Gift Box Combo",desc:"Hamper + Calligraphy + Card",price:1499,img:"https://images.unsplash.com/photo-1512474932049-78ac23f0c9f0?w=600"},
 {name:"Custom Birthday Box",desc:"Made for Birthday",price:899,img:"https://images.unsplash.com/photo-1513201099705-a9746e1e201f?w=600"},
 ];
-let cart=[];
-let grid=document.getElementById('productGrid');
-products.forEach((p,i)=>{
-grid.innerHTML+=`<div class="card"><img src="${p.img}"><h3>${p.name}</h3><p>${p.desc}</p><div class="price">₹${p.price}</div><button onclick="addCart(${i})">Add to Cart</button><button style="background:#C9A86A" onclick="buyNow(${i})">Order Now</button></div>`;
-});
+let cart=[];let grid=document.getElementById('productGrid');
+products.forEach((p,i)=>{grid.innerHTML+=`<div class="card"><img src="${p.img}"><h3>${p.name}</h3><p>${p.desc}</p><div class="price">₹${p.price}</div><div class="card-btns"><button onclick="addCart(${i})">Add to Cart</button><button class="gold" onclick="buyNow(${i})">Order Now</button></div></div>`;});
 function addCart(i){cart.push(products[i]);updateCart();alert(products[i].name+' added!')}
 function updateCart(){document.getElementById('cartCount').innerText=cart.length;let t=0;cart.forEach(c=>t+=c.price);document.getElementById('cartTotal').innerText=t;}
 function buyNow(i){document.getElementById('oProduct').selectedIndex=i;document.getElementById('order').scrollIntoView({behavior:'smooth'});}
 function goOrder(){document.getElementById('order').scrollIntoView({behavior:'smooth'});}
-function placeOrder(){
-let n=document.getElementById('oName').value, ph=document.getElementById('oPhone').value, ad=document.getElementById('oAddress').value;
-let pr=document.getElementById('oProduct').value, q=document.getElementById('oQty').value;
-if(!n||!ph||!ad){alert('Please fill Name, Phone, Address!');return;}
-let msg=`Hi GIFTORA! I want to order:\nProduct: ${pr}\nQty: ${q}\nName: ${n}\nPhone: ${ph}\nAddress: ${ad}`;
-document.getElementById('orderMsg').innerText='Thank you '+n+'! Opening WhatsApp...';
-window.open('https://wa.me/919876543210?text='+encodeURIComponent(msg),'_blank');
-}
+function placeOrder(){let n=document.getElementById('oName').value,ph=document.getElementById('oPhone').value,ad=document.getElementById('oAddress').value;let pr=document.getElementById('oProduct').value,q=document.getElementById('oQty').value;if(!n||!ph||!ad){alert('Please fill Name, Phone, Address!');return;}let msg=`Hi GIFTORA! I want to order:\nProduct: ${pr}\nQty: ${q}\nName: ${n}\nPhone: ${ph}\nAddress: ${ad}`;document.getElementById('orderMsg').innerText='Thank you '+n+'! Opening WhatsApp...';window.open('https://wa.me/919876543210?text='+encodeURIComponent(msg),'_blank');}
 function toggleChat(){let b=document.getElementById('chatBox');b.style.display=b.style.display==='block'?'none':'block';}
-function sendChat(){
-let inp=document.getElementById('chatText');let t=inp.value.trim();if(!t)return;
-let box=document.getElementById('chatMsgs');
-box.innerHTML+=`<div class="msg user">${t}</div>`;inp.value='';
-setTimeout(()=>{
-let low=t.toLowerCase();let reply="Beautiful choice! 💖 You can order from the form above or on WhatsApp. Do you want Hamper or Bouquet?";
-if(low.includes('price')||low.includes('cost'))reply="Prices: Calligraphy ₹499, Hamper ₹999, Bouquet ₹799, Chocolate Tower ₹1299. Which one do you like?";
-else if(low.includes('hamper'))reply="Our Handmade Hamper is ₹999 - Includes chocolates + card + calligraphy! Want to order?";
-else if(low.includes('bouquet'))reply="Bouquet is ₹799 - Fresh & beautiful! For which occasion?";
-else if(low.includes('delivery')||low.includes('ship'))reply="Yes! We ship all over India from Mangalore! Delivery in 3-5 days. Where are you from?";
-else if(low.includes('custom'))reply="Yes! We do full custom! Send me name + message you want in calligraphy!";
-box.innerHTML+=`<div class="msg ai">${reply}</div>`;box.scrollTop=box.scrollHeight;
-},600);
-}
+function sendChat(){let inp=document.getElementById('chatText');let t=inp.value.trim();if(!t)return;let box=document.getElementById('chatMsgs');box.innerHTML+=`<div class="msg user">${t}</div>`;inp.value='';setTimeout(()=>{let low=t.toLowerCase();let reply="Beautiful choice! 💖 You can order from the form above or on WhatsApp. Do you want Hamper or Bouquet?";if(low.includes('price')||low.includes('cost'))reply="Prices: Calligraphy ₹499, Hamper ₹999, Bouquet ₹799, Chocolate Tower ₹1299. Which one do you like?";else if(low.includes('hamper'))reply="Our Handmade Hamper is ₹999 - Includes chocolates + card + calligraphy! Want to order?";else if(low.includes('bouquet'))reply="Bouquet is ₹799 - Fresh & beautiful! For which occasion?";else if(low.includes('delivery')||low.includes('ship'))reply="Yes! We ship all over India from Mangalore! Delivery in 3-5 days. Where are you from?";else if(low.includes('custom'))reply="Yes! We do full custom! Send me name + message you want in calligraphy!";box.innerHTML+=`<div class="msg ai">${reply}</div>`;box.scrollTop=box.scrollHeight;},600);}
 </script>
 </body>
 </html>
